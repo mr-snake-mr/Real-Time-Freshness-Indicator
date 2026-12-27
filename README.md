@@ -1,5 +1,12 @@
 # Real-Time Freshness Indicator
 
+<p align="center">
+  <a href="https://kishore200630-freshness-indicator.hf.space/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_THE_APP-00E676?style=for-the-badge&amp;labelColor=043C2A&amp;logo=googlechrome&amp;logoColor=white" alt="Open the live live_demo" height="46"></a>
+</p>
+
+<h3 align="center"><a href="https://kishore200630-freshness-indicator.hf.space/">&#9654; Live demo: kishore200630-freshness-indicator.hf.space</a></h3>
+
+
 Photograph a fruit or vegetable and get a freshness score plus a shelf-life estimate.
 
 This repository is a fork of the team project `Kishore-R45/Real-Time-Freshness-Indicator`. The work is the subject of published patent application **IN202641004962 A1**, "Real-Time Freshness Indicator" (inventors Naga Adarsh S, Mukesh V, Kishore R).
